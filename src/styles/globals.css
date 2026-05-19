@@ -1,0 +1,55 @@
+*, *::before, *::after {
+  margin: 0; padding: 0; box-sizing: border-box;
+  -webkit-tap-highlight-color: transparent;
+}
+
+:root {
+  --saffron: #FF6B00;
+  --saffron-light: #FF8C3A;
+  --saffron-pale: #FFF3E8;
+  --green: #1A7A3C;
+  --green-light: #2EA855;
+  --green-pale: #E8F5EE;
+  --gold: #D4A017;
+  --gold-light: #F0C040;
+  --sky: #1565C0;
+  --sky-light: #42A5F5;
+  --bg: #FAFAF7;
+  --text: #1A1A1A;
+  --text-muted: #666;
+  --white: #FFFFFF;
+  --radius: 16px;
+  --radius-sm: 10px;
+  --shadow: 0 4px 24px rgba(0,0,0,0.08);
+  --shadow-hover: 0 8px 40px rgba(0,0,0,0.14);
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: 'Noto Sans Devanagari', sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 4px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: var(--saffron); border-radius: 10px; }
+
+/* Touch targets - iOS/Android minimum 44px */
+button, a { min-height: 44px; display: inline-flex; align-items: center; }
+
+/* Safe area insets for iOS notch */
+.safe-top { padding-top: env(safe-area-inset-top); }
+.safe-bottom { padding-bottom: env(safe-area-inset-bottom); }
+
+section { padding: 64px 20px; }
+
+@media (max-width: 480px) {
+  section { padding: 48px 16px; }
+}
